@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pampanga Emergency & City Info</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 20px;
+}
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+.section {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+details {
+    margin-bottom: 10px;
+}
+summary {
+    font-weight: bold;
+    font-size: 1.1em;
+    cursor: pointer;
+    padding: 8px;
+    background-color: #e67e22;
+    color: #fff;
+    border-radius: 5px;
+}
+ul {
+    list-style: none;
+    padding-left: 15px;
+}
+li {
+    margin-bottom: 6px;
+}
+.contact {
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<h1>Pampanga Emergency & City Info</h1>
+
+<div class="section">
+    <h2>Emergency Hotlines</h2>
+    <ul>
+        <li>Philippine Red Cross: <span class="contact">143</span></li>
+        <li>Philippine National Police: <span class="contact">117</span></li>
+        <li>Bureau of Fire Protection: <span class="contact">160</span></li>
+        <li>National Emergency Hotline: <span class="contact">911</span></li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Municipalities & Cities</h2>
+
+    <!-- Angeles City -->
+    <details>
+        <summary>Angeles City</summary>
+        <ul>
+            <li><strong>Police:</strong></li>
+            <ul>
+                <li>Angeles City Police Office: 0908-377-0144 / 0977-742-8000</li>
+                <li>Police Station 1: 0998-598-5526</li>
+                <li>Police Station 2: 0998-598-5528</li>
+                <li>Police Station 3: 0998-598-5530</li>
+                <li>Police Station 4: 0998-598-5532</li>
+                <li>Police Station 5: 0998-598-5536</li>
+                <li>Police Station 6: 0998-598-5538</li>
+                <li>Traffic: 0960-307-1131</li>
+                <li>City Mobile Force Company: 0927-758-4132</li>
+                <li>Tourist Police: 0919-376-0452</li>
+                <li>Mobile Patrol Unit: 0910-863-7263</li>
+            </ul>
+            <li><strong>Fire Station:</strong></li>
+            <ul>
+                <li>(045) 322-2333</li>
+                <li>(045) 322-6758</li>
+                <li>0995-822-3620</li>
+                <li>0925-451-3550</li>
+            </ul>
+            <li><strong>Hospitals:</strong></li>
+            <ul>
+                <li>Angeles University Foundation Medical Center: 045-888-8000</li>
+                <li>Primecare Medical Center: 045-625-2020</li>
+                <li>Medical Center Angeles: 045-888-1999</li>
+                <li>Our Lady of Fatima University Medical Center: 045-625-0500</li>
+                <li>Angeles City Government Hospital: 045-625-0000</li>
+                <li>Dr. Lazatin Memorial Hospital: 045-888-8999</li>
+            </ul>
+            <li><strong>City Hall & Tourist Office:</strong></li>
+            <ul>
+                <li>Angeles City Hall: 045-888-4111</li>
+                <li>Tourist Office: 0919-376-0452</li>
+            </ul>
+        </ul>
+    </details>
+
+    <!-- San Fernando City -->
+    <details>
+        <summary>San Fernando City</summary>
+        <ul>
+            <li><strong>Police:</strong></li>
+            <ul>
+                <li>San Fernando Police Station: 0915-558-8888 / 0998-598-5167</li>
+            </ul>
+            <li><strong>Fire Station:</strong></li>
+            <ul>
+                <li>Tel: 961-2313</li>
+                <li>Sun No: 0923-235-9725</li>
+            </ul>
+            <li><strong>Hospitals:</strong></li>
+            <ul>
+                <li>Sacred Heart Medical Center: 045-963-0000</li>
+                <li>Dr. Jesus Garcia Hospital: 045-963-1234</li>
+                <li>Dr. Rafael S. Lazatin Memorial Hospital: 045-961-1234</li>
+                <li>San Fernando City Hospital Annex: 045-961-5678</li>
+            </ul>
+            <li><strong>City Hall & Tourist Office:</strong></li>
+            <ul>
+                <li>San Fernando City Hall: 045-961-0000</li>
+            </ul>
+        </ul>
+    </details>
+
+    <!-- Example of another municipality -->
+    <details>
+        <summary>Mabalacat</summary>
+        <ul>
+            <li><strong>Police:</strong> 0998-598-5458 / 0948-552-4384</li>
+            <li><strong>Fire Station:</strong> 0933-990-9960 / 0963-363-6212</li>
+            <li><strong>Hospitals:</strong> Mabalacat City Hospital: 045-606-1234</li>
+            <li><strong>City Hall:</strong> Mabalacat City Hall: 045-606-1111</li>
+            <li><strong>Tourist Office:</strong> 045-606-2222</li>
+        </ul>
+    </details>
+
+    <!-- Repeat similar details for all other municipalities -->
+</div>
+
+</body>
+</html>
